@@ -216,7 +216,7 @@
       "name": "Manufacturer Info Section",
       "settings": {
         "container": "container-fluid",
-        "description": "<p><strong>Mfg.by:</strong><br/>For Manufacturing details refer to the first letter of code A/B/C/D/E of the Batch number.</p>",
+        "description": "<p><strong>Mfg.by:</strong><br/>For Manufacturing details refer to the first letter of code A/B/C/D/E/F/G/H/I/J/K/L/M/N/O of the Batch number.</p>",
         "license_number": "",
         "facebook_link": "https://www.facebook.com/rasnainternational",
         "instagram_link": "https://www.instagram.com/rasna_international/",
